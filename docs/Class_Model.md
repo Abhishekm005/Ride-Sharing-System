@@ -33,7 +33,7 @@
 |          Driver          |
 +--------------------------+
 | - id                     |
-| - name                   |
+| - name                   | 
 | - currentLocation        |
 | - available              |
 | - completedRides         |
